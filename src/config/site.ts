@@ -53,12 +53,22 @@ export const departures: Departure[] = [
   { id: 'winter-2027', season: 'Winter', dates: 'Wed 1 to Sun 5 December 2027', note: 'Cold water, empty trails, wild weather. For the committed.' },
 ];
 
+/**
+ * Application fee. Shown on the site; NOT collected by the site.
+ * Collect manually after the first call, and only once legal advice and a payment
+ * provider are in place (see LAUNCH_BLOCKERS.md).
+ */
+export const applicationFee = {
+  amount: '€250',
+  summary: 'Shortlisted applicants pay a €250 application fee before screening. It comes off your expedition price if you’re accepted, and it’s refunded in full if you’re not, or if your expedition doesn’t run.',
+};
+
 export const cta = {
   apply: 'Apply for a place',
   applyShort: 'Apply',
   ebook: 'Get the free ebook',
   applyTerms:
-    'Applying is free and commits you to nothing. Places are confirmed after a conversation with us and screening. No payment is taken at application.',
+    'Every applicant is vetted. Sending this form is free; if we shortlist you after a call, there is a €250 application fee, credited to your place or refunded in full. Nothing is charged on this website.',
 };
 
 /**

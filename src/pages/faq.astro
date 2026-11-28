@@ -1,6 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
-import { site, expedition, cta } from '../config/site';
+import { site, expedition, cta, applicationFee } from '../config/site';
 ---
 
 <Base title="FAQ" description="Fitness, psilocybin, safety, the law, price, dates and how applying works.">
@@ -44,7 +44,11 @@ import { site, expedition, cta } from '../config/site';
         </details>
         <details>
           <summary>How does applying work?</summary>
-          <p>Send an application, then we’ll set up a short call, then screening, then we confirm your place. Applying is free and commits you to nothing.</p>
+          <p>Every place is by application, and not everyone is accepted. You apply (free), we talk, and if we shortlist you there’s a {applicationFee.amount} application fee before screening. It comes off your expedition price if you’re accepted. If you’re not, or your expedition doesn’t run, it’s refunded in full.</p>
+        </details>
+        <details>
+          <summary>Why charge to apply?</summary>
+          <p>Because the group matters. A small fee means everyone in the room has thought hard about being there, and it pays for proper screening. If we say no, you get it back.</p>
         </details>
         <details>
           <summary>Can I keep my phone?</summary>
@@ -60,7 +64,7 @@ import { site, expedition, cta } from '../config/site';
         <h2>Still have a question?</h2>
         {site.contactEmail
           ? <p>Email <a href={`mailto:${site.contactEmail}`}>{site.contactEmail}</a>.</p>
-          : <p>Apply and ask us on the call. Applying commits you to nothing.</p>}
+          : <p>Apply and ask us on the call. Sending the form is free.</p>}
         <div class="btn-row"><a class="btn btn--clay" href="/dates#apply">{cta.apply}</a></div>
       </div>
     </div>

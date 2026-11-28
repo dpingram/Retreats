@@ -98,7 +98,7 @@ const successHeading =
         ? ebook.available
           ? 'Download it below. We’ll also send a copy to your inbox.'
           : `It lands in your inbox the day it’s published (${ebook.publishedLabel.toLowerCase()}).`
-        : 'We’ll be in touch to set up a short conversation: who you are, what you’re after, and whether this is the right fit.'}
+        : 'We read every application. If it looks like a fit, we’ll be in touch to set up a call.'}
     </p>
     {type === 'ebook' && ebook.available && <p><a class="btn" href={ebook.fileUrl} download>Download the ebook (PDF)</a></p>}
   </div>

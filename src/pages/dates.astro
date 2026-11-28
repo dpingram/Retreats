@@ -2,7 +2,7 @@
 import Base from '../layouts/Base.astro';
 import SignupForm from '../components/SignupForm.astro';
 import Landscape from '../components/Landscape.astro';
-import { expedition, departures, cta } from '../config/site';
+import { expedition, departures, cta, applicationFee } from '../config/site';
 ---
 
 <Base title="Dates and price" description="2027 expedition dates, price and what’s included. Apply for a place on a five-day expedition on Portugal’s Atlantic coast.">
@@ -38,17 +38,19 @@ import { expedition, departures, cta } from '../config/site';
         <h3>Not included</h3>
         <ul>{expedition.excluded.map((i) => <li>{i}</li>)}</ul>
 
-        <h2>How applying works</h2>
+        <h2>We vet everyone</h2>
+        <p>Twelve people, five days, one group. Who’s in it matters, so every place goes through the same process.</p>
         <ol>
-          <li>Send your application. It takes two minutes.</li>
-          <li>We set up a short call to get to know you and answer your questions.</li>
-          <li>Private medical and psychological screening.</li>
-          <li>We confirm your place.</li>
+          <li><strong>Apply.</strong> Two minutes, free.</li>
+          <li><strong>Call.</strong> A conversation about who you are and what you’re after. Not everyone goes further.</li>
+          <li><strong>Application fee.</strong> {applicationFee.summary}</li>
+          <li><strong>Screening.</strong> Private medical and psychological screening.</li>
+          <li><strong>Accepted.</strong> We offer you a place on your expedition.</li>
         </ol>
         <p class="note">{cta.applyTerms}</p>
       </div>
       <div id="apply">
-        <SignupForm type="apply" heading={cta.apply} intro="Only your email is required. The rest helps us get the conversation going." submitLabel="Send application" />
+        <SignupForm type="apply" heading={cta.apply} intro="Only your email is required. The more you tell us, the better the first conversation." submitLabel="Send application" />
       </div>
     </div>
   </section>

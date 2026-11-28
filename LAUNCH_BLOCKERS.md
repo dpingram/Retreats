@@ -25,6 +25,12 @@ The site is written as if expeditions are running (Ferriss-style demand test). T
 - **Guardrails kept:** no payment taken at application (stated on the form), no fake scarcity beyond the real 12-person group size, no testimonials, no invented names or credentials, no efficacy or treatment claims.
 - **Risk to note:** advertising a retreat built around a controlled substance as if it is running increases exposure under UK consumer protection and advertising rules and with ad platforms. Get the lawyer to read the live copy before paid traffic.
 
+## Application fee (€250)
+
+- Site states shortlisted applicants pay €250 after the call, credited to the place or refunded in full if not accepted **or if the expedition doesn't run**. Keep that last clause: without it you are holding money for a service that may never exist.
+- The site does not collect it. Do not collect it from anyone until: Portuguese legal advice is in hand; a payment provider has approved the business (Stripe and most processors restrict drug-related businesses, so get written approval first or risk frozen funds); refund terms and a written policy exist; and you can actually run the expedition you're taking the fee for.
+- Mixed currencies: price is in £, fee in €. Pick one before launch.
+
 ## Must be resolved before accepting bookings or delivering anything (not before registering interest)
 
 - Portuguese legal advice on whether a commercial retreat can lawfully supply or administer psilocybin. Decriminalisation of personal possession does not settle this.
