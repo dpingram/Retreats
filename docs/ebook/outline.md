@@ -1,6 +1,6 @@
 # Ebook outline (DRAFT for review)
 
-Provisional title: *Psychedelics for the Sceptical Professional* (see voice section; the earlier title is retired)
+**PAUSED by founder pending detailed review. Title and positioning are open; "Sceptical Professional" was my suggestion and is rejected.** Original brief title for reference: *Psychedelics and Human Performance: A Guide for the Intellectually Curious*.
 Length: 15-20 pages. Audience: accomplished professionals, not recreational users. Free download, lead magnet for the founding cohort.
 
 Status: outline only. Nothing here has been written, scientifically reviewed or legally reviewed. The site must not advertise a download until a reviewed file exists.
@@ -16,7 +16,7 @@ Status: outline only. Nothing here has been written, scientifically reviewed or 
 - Use "can open", "may loosen", "for some people", never "unlocks" as a general fact, never "will". The opinion is that it is a tool and the work is yours. The factual claim stays hedged.
 - Never imply a performance, career or health outcome. The reader supplies their own application, which also keeps the guide inside advertising and medicines rules.
 
-**Provisional title and subtitle.** *Psychedelics for the Sceptical Professional*, subtitle *What the evidence shows, what it doesn't, and why the interesting part isn't the drug.* Alternative: *Psychedelics for People Who Distrust the Hype.* This replaces the earlier working title. It sells harder and avoids implying a performance benefit that nobody has shown.
+**Title and subtitle.** Open. Do not use the "Sceptical Professional" framing. Revisit after the founder's review.
 
 **How to be sharp without making claims we cannot support**
 - Be opinionated about the evidence and the market, not about outcomes. "Most claims you have heard are overstated, and here is which ones" sells to this reader. "This will make you better at your job" does not survive scrutiny and creates legal exposure.
