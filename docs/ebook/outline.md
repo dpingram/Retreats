@@ -7,7 +7,14 @@ Status: outline only. Nothing here has been written, scientifically reviewed or 
 
 ## Voice and point of view (founder direction: opinionated, must sell, never bland)
 
-**Thesis.** The drug is not the point. Most of what is sold about psychedelics is hype, and most of the dismissals are lazy. The evidence says context, preparation, expectation and what you do afterwards carry a great deal of the weight. So the serious question is how to design the experience, not whether to take a substance. That position is opinionated, contrarian to both camps, credible with a sceptical audience, and it happens to be the case for the retreat's design.
+**Thesis (founder-confirmed).** A psychedelic is one possible way to loosen habitual ways of thinking and open a different perspective. It is a door, not the work. The work of understanding yourself and changing what you do is still yours, and the surrounding design (preparation, setting, facilitation, integration) decides whether anything useful comes of it. Most of what is sold about psychedelics is hype and most dismissals are lazy. That position is opinionated, contrarian to both camps, credible with a sceptical audience, and it is the case for the retreat's design.
+
+**How to word "unlock different ways of thinking" safely.** It is the core idea, so it gets the evidence ladder treatment, not blanket assertion:
+- *Suggestive* (say "some people", "can", "in some studies"): psilocybin appears to loosen rigid thinking and shift perspective for some people. Measured evidence is small-scale (S03 open-label flexibility in depression, S11 mixed creativity result, S10 openness change without control group, S04 retreat-style trial).
+- *Hypothesis* (say "researchers propose"): the mechanism, for example altered self-referential processing.
+- *Unknown*: how often it happens, for whom, how long it lasts, and how much is expectancy and context.
+- Use "can open", "may loosen", "for some people", never "unlocks" as a general fact, never "will". The opinion is that it is a tool and the work is yours. The factual claim stays hedged.
+- Never imply a performance, career or health outcome. The reader supplies their own application, which also keeps the guide inside advertising and medicines rules.
 
 **Provisional title and subtitle.** *Psychedelics for the Sceptical Professional*, subtitle *What the evidence shows, what it doesn't, and why the interesting part isn't the drug.* Alternative: *Psychedelics for People Who Distrust the Hype.* This replaces the earlier working title. It sells harder and avoids implying a performance benefit that nobody has shown.
 
@@ -63,7 +70,7 @@ Total: roughly 18-20 pages with graphics.
 
 **Ch 3.** The depression trial that measured cognitive flexibility was open-label and small, and the cognitive gains did not track the antidepressant effect (S03). Do not generalise to healthy professionals. Personality-openness findings come from a small number of participants without a control group (S10).
 
-**Ch 4.** Strong stance: the 'will it make me better at my job' question is the wrong one, and anyone who answers yes is selling something. The creativity result is mixed, not a win, and saying so is the persuasive move for this audience. Microdosing: the best controlled self-blinding study found placebo explained the reported benefit (S02).
+**Ch 4.** Reframed with the founder's thesis: this is not a performance hack. A different way of thinking is only worth something if you do the work with it. Take the position that anyone promising professional gains from the drug alone is selling something. The creativity result is mixed, not a win, and saying so is the persuasive move for this audience. Microdosing: the best controlled self-blinding study found placebo explained the reported benefit (S02).
 
 **Ch 6.** Tone is sober and specific, never alarmist. The survey of challenging experiences shows most people called them meaningful, and some put themselves at risk (S13). Both facts go in.
 
