@@ -1,13 +1,13 @@
 ---
 import { site, nav, cta } from '../config/site';
+import logo from '../../public/brand/logo.svg?raw';
 const path = Astro.url.pathname.replace(/\/$/, '') || '/';
 ---
 
 <header class="site-header">
   <div class="wrap">
     <a class="brand" href="/" aria-label={`${site.name} home`}>
-      {site.name}
-      <small>Atlantic Portugal</small>
+      <Fragment set:html={logo} />
     </a>
     <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
     <nav class="nav" id="site-nav" aria-label="Main">

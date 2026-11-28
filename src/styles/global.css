@@ -201,3 +201,7 @@ li { margin-bottom: 0.4em; }
 .btn--ghost-light { background: transparent; color: #fff; border-color: #ffffffaa; }
 .btn--ghost-light:hover { background: #ffffff22; border-color: #fff; color: #fff; }
 @media (max-width: 40rem) { .hero-art circle { display: none; } }
+
+.brand svg { height: 2.3rem; width: auto; }
+.footer-logo svg { height: 2.6rem; width: auto; margin-bottom: 1rem; }
+@media (max-width: 24rem) { .brand svg { height: 1.9rem; } }

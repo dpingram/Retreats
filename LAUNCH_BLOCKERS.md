@@ -54,3 +54,8 @@ The site is written as if expeditions are running (Ferriss-style demand test). T
 - Interview 10-15 prospects (motivation, concerns, programme fit, willingness to pay the indicative price).
 - Do not treat guide sign-ups as proof of demand. Distinguish free-download leads from qualified retreat prospects.
 - Track by source/medium/campaign: visits, guide requests, cohort registrations, conversion, cost per lead, interview bookings, stated willingness to pay. The forms capture `utm_*` and referrer hostname; this goes to the form endpoint only, never to analytics.
+
+## Logo
+
+- Files in `public/brand/` (horizontal, reversed, stacked, mark, reversed mark) plus `public/favicon.svg`. Wordmark is Cormorant Garamond SemiBold (SIL Open Font License, free for logo use), converted to outlines so it needs no font installed.
+- The mark (arched doorway, sun on the Atlantic horizon) is tied to the working name only loosely and would survive a rename. Run a basic trademark search on the mark and name together before investing in print or signage.

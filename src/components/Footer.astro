@@ -1,5 +1,6 @@
 ---
 import { site, nav, departures, cta } from '../config/site';
+import logo from '../../public/brand/logo-reversed.svg?raw';
 const year = new Date().getFullYear();
 ---
 
@@ -7,7 +8,7 @@ const year = new Date().getFullYear();
   <div class="wrap">
     <div class="cols">
       <div>
-        <h2>{site.name}</h2>
+        <div class="footer-logo"><Fragment set:html={logo} /></div>
         <p>Five-day expeditions on Portugal’s Atlantic coast. Trail, ocean, psilocybin and the hard questions, in groups of twelve.</p>
         {site.contactEmail && <p><a href={`mailto:${site.contactEmail}`}>{site.contactEmail}</a></p>}
       </div>
