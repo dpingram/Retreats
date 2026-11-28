@@ -1,13 +1,29 @@
 # Ebook outline (DRAFT for review)
 
-Provisional title: *Psychedelics and Human Performance: A Guide for the Intellectually Curious*
+Provisional title: *Psychedelics for the Sceptical Professional* (see voice section; the earlier title is retired)
 Length: 15-20 pages. Audience: accomplished professionals, not recreational users. Free download, lead magnet for the founding cohort.
 
 Status: outline only. Nothing here has been written, scientifically reviewed or legally reviewed. The site must not advertise a download until a reviewed file exists.
 
-## Recommendation on the title
+## Voice and point of view (founder direction: opinionated, must sell, never bland)
 
-"Human Performance" overpromises. As far as this research found, there is no direct evidence that psychedelics improve professional performance, and the title implies there is. Chapter 4 says so, so the title and the content would contradict each other. Suggested alternatives to test: *Psychedelics and the Examined Life: A Guide for the Intellectually Curious*, or *Psychedelics, Self-Awareness and Habit: What the Evidence Says*. Decision for the founder.
+**Thesis.** The drug is not the point. Most of what is sold about psychedelics is hype, and most of the dismissals are lazy. The evidence says context, preparation, expectation and what you do afterwards carry a great deal of the weight. So the serious question is how to design the experience, not whether to take a substance. That position is opinionated, contrarian to both camps, credible with a sceptical audience, and it happens to be the case for the retreat's design.
+
+**Provisional title and subtitle.** *Psychedelics for the Sceptical Professional*, subtitle *What the evidence shows, what it doesn't, and why the interesting part isn't the drug.* Alternative: *Psychedelics for People Who Distrust the Hype.* This replaces the earlier working title. It sells harder and avoids implying a performance benefit that nobody has shown.
+
+**How to be sharp without making claims we cannot support**
+- Be opinionated about the evidence and the market, not about outcomes. "Most claims you have heard are overstated, and here is which ones" sells to this reader. "This will make you better at your job" does not survive scrutiny and creates legal exposure.
+- Take sides on judgement calls and label them as the author's view: set and setting beat the molecule as a design principle; wellness-industry mysticism is a red flag; rushed, unscreened, drug-first retreats are a bad idea; integration is where the value is won or lost.
+- Name the enemies: hype, guaranteed transformation, evangelism, dismissal without reading the data. Naming them is not the same as making a promise.
+- Use specificity and stakes: real study sizes, real caveats, real trade-offs, vivid scenes of the problem (the reader who has optimised everything except their own thinking). Short sentences, strong verbs, direct address, a point of view in every chapter opening.
+- A hook per chapter, a pull-quote per chapter, a "Here is what I actually think" box at the end of each chapter.
+- No invented testimonials, case studies or "a client told me". Composite characters only if clearly labelled as illustrative.
+
+**Lines that stay fixed even in an opinionated voice** (these are the brief's guardrails plus legal reality, not blandness)
+- No promise or implication that psychedelic use improves performance, cures or treats anything, or produces guaranteed breakthroughs. Opinion is fine; implied efficacy is not.
+- No dosing, sourcing or self-administration content. No quoted trial doses.
+- Factual statements about evidence, safety and law must be accurate and sourced. Opinion must read as opinion.
+- Promotion of controlled substances to the public carries real legal and advertising risk in the UK (psilocybin is controlled; medicines advertising rules also apply). Because the guide is marketing for a retreat that involves a controlled substance, a lawyer reviews the final text before it is advertised. Strong copy should survive that review if it argues from evidence and design, not from benefits.
 
 ## Editorial rules (apply to every chapter)
 
@@ -29,14 +45,14 @@ Status: outline only. Nothing here has been written, scientifically reviewed or 
 | # | Section | Pages | Purpose | Key sources (see `sources.md`) |
 |---|---------|-------|---------|-------------------------------|
 | - | Front matter and how to read this | 1 | Scope, who it is for, not medical advice, evidence ladder explained. Short reader note on how the guide was reviewed (only once true). | - |
-| 1 | What psychedelics are | 2 | Classic psychedelics in plain terms; psilocybin and LSD; what an acute experience can involve; what this guide does not cover (microdosing is a separate, weaker evidence base). Brief UK legal status, verified. | S-pharmacology review (to locate), UK legal (to locate) |
-| 2 | What the research actually shows | 3-4 | A map of the evidence: clinical trials in depression; healthy-volunteer studies; observational retreat studies. Separate "who was studied" from "what was found". Include an evidence-ladder graphic. | S06, S07, S08, S10, S11, S12, S14, S15 |
-| 3 | Psychological flexibility, self-awareness and habitual thinking | 2-3 | What researchers have measured and proposed about rigid thinking and self-referential processing. Clearly separate measured findings from theory. | S03, S04, S10 |
-| 4 | Creativity, cognition and performance: what remains uncertain | 2 | Creativity findings in healthy volunteers (mixed: acute dip in deliberate tasks, later gains in divergent thinking). Microdosing and the placebo problem. State directly that there is no good evidence psychedelics improve professional performance. | S11, S05, S02 |
-| 5 | Context, preparation and integration | 2 | Why set and setting matter; what screening, preparation and integration involve; why expectancy muddies the evidence. | S09, S13, S16, S17 |
-| 6 | Risks and who should not take part | 2-3 | Distressing experiences, risk-taking behaviour while intoxicated, psychosis and family history, medication interactions (to be sourced), integration difficulty. Screening exclusions. When to seek professional advice. | S01, S09, S13, S18 |
-| 7 | Reflective questions and practical non-drug tools | 2 | Exercises drawing on Adlerian, Socratic and secular mindfulness practice that need no substance. Framed as tools, not outcomes. This chapter works as a standalone for readers who never take a psychedelic. | Sources to locate for mindfulness evidence |
-| 8 | About the proposed retreat | 1 | Honest status: proposed, no dates or venue, legal route unverified, interest registration only. CTA to register. | - |
+| 1 | What this stuff actually is (and isn't) | 2 | Classic psychedelics in plain terms; psilocybin and LSD; what an acute experience can involve; what this guide does not cover (microdosing is a separate, weaker evidence base). Brief UK legal status, verified. | S-pharmacology review (to locate), UK legal (to locate) |
+| 2 | The evidence is better than the sceptics say and worse than the evangelists claim | 3-4 | A map of the evidence: clinical trials in depression; healthy-volunteer studies; observational retreat studies. Separate "who was studied" from "what was found". Include an evidence-ladder graphic. | S06, S07, S08, S10, S11, S12, S14, S15 |
+| 3 | The habit problem: your best thinking may be your biggest blind spot | 2-3 | What researchers have measured and proposed about rigid thinking and self-referential processing. Clearly separate measured findings from theory. | S03, S04, S10 |
+| 4 | The performance myth: wrong question, better question | 2 | Creativity findings in healthy volunteers (mixed: acute dip in deliberate tasks, later gains in divergent thinking). Microdosing and the placebo problem. State directly that there is no good evidence psychedelics improve professional performance. | S11, S05, S02 |
+| 5 | Set, setting and the case against the drug-first approach | 2 | Why set and setting matter; what screening, preparation and integration involve; why expectancy muddies the evidence. | S09, S13, S16, S17 |
+| 6 | Who shouldn't, and why a good programme says no | 2-3 | Distressing experiences, risk-taking behaviour while intoxicated, psychosis and family history, medication interactions (to be sourced), integration difficulty. Screening exclusions. When to seek professional advice. | S01, S09, S13, S18 |
+| 7 | Do the work without the drug | 2 | Exercises drawing on Adlerian, Socratic and secular mindfulness practice that need no substance. Framed as tools, not outcomes. This chapter works as a standalone for readers who never take a psychedelic. | Sources to locate for mindfulness evidence |
+| 8 | Where we come in | 1 | Honest status: proposed, no dates or venue, legal route unverified, interest registration only. CTA to register. | - |
 | - | References and glossary | 1-2 | Full verified references; plain-English glossary. | - |
 
 Total: roughly 18-20 pages with graphics.
@@ -47,7 +63,7 @@ Total: roughly 18-20 pages with graphics.
 
 **Ch 3.** The depression trial that measured cognitive flexibility was open-label and small, and the cognitive gains did not track the antidepressant effect (S03). Do not generalise to healthy professionals. Personality-openness findings come from a small number of participants without a control group (S10).
 
-**Ch 4.** Use the creativity result honestly: it is mixed, not a win. Microdosing: the best controlled self-blinding study found placebo explained the reported benefit (S02).
+**Ch 4.** Strong stance: the 'will it make me better at my job' question is the wrong one, and anyone who answers yes is selling something. The creativity result is mixed, not a win, and saying so is the persuasive move for this audience. Microdosing: the best controlled self-blinding study found placebo explained the reported benefit (S02).
 
 **Ch 6.** Tone is sober and specific, never alarmist. The survey of challenging experiences shows most people called them meaningful, and some put themselves at risk (S13). Both facts go in.
 
