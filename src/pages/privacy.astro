@@ -1,0 +1,44 @@
+---
+import Base from '../layouts/Base.astro';
+import { site, integrations } from '../config/site';
+---
+
+<Base title="Privacy notice" description="How personal information submitted through this website is used.">
+  <section class="section">
+    <div class="wrap prose">
+      <p class="eyebrow">Privacy notice</p>
+      <h1>Your privacy</h1>
+      <p>This notice explains how {site.name}, a proposed personal development retreat, uses personal information you submit on this website.</p>
+
+      <h2>What we collect</h2>
+      <ul>
+        <li><strong>Free guide form:</strong> your email address and, optionally, your name.</li>
+        <li><strong>Founding cohort form:</strong> your email address and, optionally, your name, role or sector, a short note on your motivation, and how the indicative price feels to you.</li>
+        <li>Your consent to be contacted, and when you gave it.</li>
+        <li>Where you came from (for example, a campaign or referring site), so we can see which channels work.</li>
+      </ul>
+      <p>Please do not send us medical or health information. We are not collecting any at this stage.</p>
+
+      <h2>Why we use it</h2>
+      <p>To send you the guide, to contact you about the proposed founding cohort and related updates, and to understand interest in the proposal. We rely on your consent. We will not sell your details.</p>
+
+      <h2>Unsubscribing and your rights</h2>
+      <p>Every email will include an unsubscribe link. You can also ask us to access, correct or delete your information at any time.</p>
+
+      <h2>Analytics</h2>
+      <p>
+        {integrations.plausibleDomain
+          ? 'We use privacy-friendly analytics to count visits and conversions. We do not send the content of forms to analytics, and it does not use advertising cookies.'
+          : 'This site currently does not run analytics. If we add privacy-friendly analytics, we will say so here, and we will never send the content of forms to analytics services.'}
+      </p>
+
+      <h2>Who processes your information</h2>
+      <p>We will name our email and form processors here before collecting live data.</p>
+
+      <h2>Contact</h2>
+      {site.contactEmail
+        ? <p>Email <a href={`mailto:${site.contactEmail}`}>{site.contactEmail}</a>.</p>
+        : <p>Contact details will be published here before the site collects live data.</p>}
+    </div>
+  </section>
+</Base>

@@ -1,0 +1,43 @@
+---
+/**
+ * Placeholder landscape illustration (not photography). Replace with licensed
+ * or commissioned imagery before launch; see LAUNCH_BLOCKERS.md.
+ */
+interface Props {
+  variant?: 'ridge' | 'coast' | 'trail';
+  class?: string;
+}
+const { variant = 'ridge', class: className } = Astro.props;
+
+const sets = {
+  ridge: [
+    'M0 420 C120 380 200 300 320 330 S520 440 640 360 S860 240 980 300 S1120 380 1200 340 V600 H0Z',
+    'M0 480 C140 440 260 380 380 420 S600 500 760 430 S980 360 1200 440 V600 H0Z',
+    'M0 540 C200 510 340 480 520 510 S860 560 1200 500 V600 H0Z',
+  ],
+  coast: [
+    'M0 380 C160 360 300 400 460 380 S760 330 900 360 S1100 340 1200 330 V600 H0Z',
+    'M0 470 C200 450 380 500 600 470 S980 430 1200 460 V600 H0Z',
+    'M0 540 C150 520 320 560 560 535 S960 510 1200 545 V600 H0Z',
+  ],
+  trail: [
+    'M0 360 C140 300 240 240 380 280 S600 400 740 340 S960 200 1200 280 V600 H0Z',
+    'M0 450 C200 410 300 360 480 400 S780 500 1000 420 S1140 400 1200 410 V600 H0Z',
+    'M0 530 C180 500 420 540 640 515 S1000 480 1200 520 V600 H0Z',
+  ],
+};
+const layers = sets[variant];
+const fills = ['#1d4552', '#2c5a69', '#3d6f7e'];
+---
+
+<svg class={className} viewBox="0 0 1200 600" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Illustrative landscape" focusable="false">
+  <defs>
+    <linearGradient id={`sky-${variant}`} x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#12303a"></stop>
+      <stop offset="1" stop-color="#27505d"></stop>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="600" fill={`url(#sky-${variant})`}></rect>
+  <circle cx="900" cy="170" r="46" fill="#e9c9a8" opacity="0.85"></circle>
+  {layers.map((d, i) => <path d={d} fill={fills[i]}></path>)}
+</svg>

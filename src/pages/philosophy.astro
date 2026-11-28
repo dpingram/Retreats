@@ -1,0 +1,47 @@
+---
+import Base from '../layouts/Base.astro';
+import Landscape from '../components/Landscape.astro';
+import { cta } from '../config/site';
+---
+
+<Base title="Philosophy" description="The practical Adlerian and secular Buddhist ideas, Socratic questioning and performance psychology behind the proposed programme.">
+  <section class="page-hero">
+    <div class="hero-art" aria-hidden="true"><Landscape variant="ridge" /></div>
+    <div class="wrap">
+      <p class="eyebrow">Philosophy</p>
+      <h1>Questions, not prescriptions.</h1>
+      <p class="lede">Practical ideas for understanding yourself better and acting on it. Accessible rather than academic, and never mystical.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap grid grid-2">
+      <article class="card">
+        <h3>Practical Adlerian principles</h3>
+        <p>Drawing on the individual psychology of Alfred Adler: personal responsibility, courage, encouragement, contribution to others, and self-directed growth. Your past explains a lot, but it does not decide what you do next.</p>
+      </article>
+      <article class="card">
+        <h3>Secular, practical Buddhist principles</h3>
+        <p>Awareness, acceptance, non-attachment and recognising habitual reactions. Offered as everyday mental skills, without religious belief or ritual.</p>
+      </article>
+      <article class="card">
+        <h3>Socratic questioning</h3>
+        <p>Facilitators ask rather than tell, so that you find your own answers. Advice you reason your way to tends to stick better than advice you are given.</p>
+      </article>
+      <article class="card">
+        <h3>Performance psychology and coaching</h3>
+        <p>Practical tools and structured reflection that you can use after you leave, supported by professional coaching and facilitation.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="section section--sand">
+    <div class="wrap prose">
+      <h2>How this shows up in practice</h2>
+      <p>On the trail, in conversation and in quiet moments, the questions are simple and hard. What do I habitually do when things get difficult? What am I holding onto? What would courage look like here? What am I responsible for, and what am I not?</p>
+      <p>The aim is not to hand you a new belief system. It is to help you notice how you think and choose how you respond, which is the foundation of personal agency.</p>
+      <p class="note">This programme is not therapy. Facilitators, coaches and their credentials have not yet been confirmed.</p>
+      <div class="btn-row"><a class="btn btn--clay" href="/founding-cohort#register">{cta.cohort}</a></div>
+    </div>
+  </section>
+</Base>

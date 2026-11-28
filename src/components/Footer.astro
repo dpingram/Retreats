@@ -1,0 +1,38 @@
+---
+import { site, cohort, nav } from '../config/site';
+const year = new Date().getFullYear();
+---
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h2>{site.name}</h2>
+        <p>
+          A proposed five-day personal development retreat in Portugal. Currently testing interest in a founding
+          cohort.
+        </p>
+        {site.contactEmail && <p><a href={`mailto:${site.contactEmail}`}>{site.contactEmail}</a></p>}
+      </div>
+      <div>
+        <h2>Explore</h2>
+        <ul>
+          {nav.map((item) => <li><a href={item.href}>{item.label}</a></li>)}
+          <li><a href="/privacy">Privacy notice</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Status</h2>
+        <p>
+          <strong>{cohort.statusLabel}.</strong>{' '}
+          {cohort.statusDetail} Nothing on this site is an offer of sale or a confirmed service.
+        </p>
+      </div>
+    </div>
+    <p class="fine">
+      &copy; {year} {site.name}.
+      {site.nameIsProvisional && ' Working name and identity are provisional.'}{' '}
+      This programme is not medical, psychological or therapeutic treatment, and nothing here is medical advice.
+    </p>
+  </div>
+</footer>

@@ -1,0 +1,107 @@
+---
+import { site, cta, consent, guide, integrations } from '../config/site';
+
+interface Props {
+  type: 'guide' | 'cohort';
+  heading: string;
+  intro?: string;
+  submitLabel: string;
+}
+const { type, heading, intro, submitLabel } = Astro.props;
+const id = `form-${type}`;
+const consentText = type === 'guide' ? consent.guide(site.name) : consent.cohort(site.name);
+const devMode = integrations.formEndpoint === '';
+const successHeading = type === 'guide' ? (guide.available ? 'Thank you. Your guide is ready.' : 'You are on the list.') : 'Thank you. Your interest is registered.';
+---
+
+<div class="form-card" data-lead-wrap>
+  <form
+    id={id}
+    method="post"
+    novalidate
+    data-lead-form={type}
+    data-endpoint={integrations.formEndpoint}
+    data-consent-text={consentText}
+    data-guide-url={guide.available ? guide.fileUrl : ''}
+    aria-labelledby={`${id}-heading`}
+  >
+    <h2 id={`${id}-heading`}>{heading}</h2>
+    {intro && <p>{intro}</p>}
+
+    <div class="alert alert--error" role="alert" data-error-summary hidden></div>
+
+    <div class="field">
+      <label for={`${id}-email`}>Email address <span class="hint">(required)</span></label>
+      <input id={`${id}-email`} name="email" type="email" autocomplete="email" required aria-describedby={`${id}-email-error`} />
+      <div class="error" id={`${id}-email-error`} data-error-for="email"></div>
+    </div>
+
+    <div class="field">
+      <label for={`${id}-name`}>Name <span class="hint">(optional)</span></label>
+      <input id={`${id}-name`} name="name" type="text" autocomplete="name" />
+    </div>
+
+    {type === 'cohort' && (
+      <>
+        <div class="field">
+          <label for={`${id}-role`}>Role or sector <span class="hint">(optional)</span></label>
+          <input id={`${id}-role`} name="role_sector" type="text" autocomplete="organization-title" placeholder="For example: partner, law" />
+        </div>
+        <div class="field">
+          <label for={`${id}-motivation`}>What draws you to this? <span class="hint">(optional, a sentence or two)</span></label>
+          <textarea id={`${id}-motivation`} name="motivation" maxlength="1000"></textarea>
+        </div>
+        <div class="field">
+          <label for={`${id}-price`}>How does the indicative price feel to you? <span class="hint">(optional)</span></label>
+          <select id={`${id}-price`} name="price_comfort">
+            <option value="">Prefer not to say</option>
+            <option value="comfortable">Comfortable</option>
+            <option value="stretch">A stretch, but I would consider it</option>
+            <option value="too_high">Too high</option>
+            <option value="depends">Depends on what is included</option>
+          </select>
+        </div>
+        <p class="form-note">Please do not include medical or health information. We are not collecting any at this stage.</p>
+      </>
+    )}
+
+    <div class="honey" aria-hidden="true">
+      <label for={`${id}-hp`}>Leave this field empty</label>
+      <input id={`${id}-hp`} name="company_website" type="text" tabindex="-1" autocomplete="off" />
+    </div>
+
+    <div class="field">
+      <div class="check">
+        <input id={`${id}-consent`} name="consent" type="checkbox" required aria-describedby={`${id}-consent-error`} />
+        <label for={`${id}-consent`}>
+          {consentText} See the <a href="/privacy">privacy notice</a>.
+        </label>
+      </div>
+      <div class="error" id={`${id}-consent-error`} data-error-for="consent"></div>
+    </div>
+
+    <button class="btn btn--clay" type="submit" data-submit>{submitLabel}</button>
+    <p class="form-note" data-note>{cta.nonBinding}</p>
+  </form>
+
+  <div class="success" data-success hidden>
+    <h3 tabindex="-1" data-success-heading>{successHeading}</h3>
+    <div class="alert alert--dev" data-dev-banner hidden>
+      Development mode: this submission was validated but <strong>not delivered or stored anywhere</strong>. Set
+      PUBLIC_FORM_ENDPOINT to enable delivery.
+    </div>
+    <p data-success-body>
+      {type === 'guide'
+        ? guide.available
+          ? 'Use the link below to download the guide.'
+          : 'The guide has not been finished yet. We will email you when it is ready. You can unsubscribe at any time.'
+        : 'This is non-binding. We will be in touch as the programme develops, and may ask if you would be willing to talk through your interest in more detail.'}
+    </p>
+    {type === 'guide' && guide.available && <p><a class="btn" href={guide.fileUrl} download>Download the guide (PDF)</a></p>}
+  </div>
+</div>
+
+<script>
+  import { initLeadForms } from '../scripts/forms';
+  initLeadForms();
+</script>

@@ -1,0 +1,138 @@
+---
+import Base from '../layouts/Base.astro';
+import Landscape from '../components/Landscape.astro';
+import { site, cohort, cta, guide } from '../config/site';
+---
+
+<Base>
+  <section class="hero">
+    <div class="hero-art" aria-hidden="true"><Landscape variant="ridge" /></div>
+    <div class="wrap">
+      <p class="eyebrow">{site.descriptor}</p>
+      <h1>{site.headline}</h1>
+      <p class="lede">{site.subhead}</p>
+      <div class="btn-row">
+        <a class="btn btn--clay" href="/founding-cohort#register">{cta.cohort}</a>
+        <a class="btn btn--ghost" href="/guide">{guide.available ? cta.guideAvailable : cta.guideForthcoming}</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="status">
+    <div class="wrap">
+      <strong>{cohort.statusLabel}</strong>
+      <span>{cohort.statusDetail} <a href="/founding-cohort">What this means</a></span>
+    </div>
+  </div>
+
+  <section class="section">
+    <div class="wrap split">
+      <div>
+        <p class="eyebrow">The proposition</p>
+        <h2>Time to think differently about how you think.</h2>
+      </div>
+      <div class="prose">
+        <p>
+          You have built something. This is a proposed five-day programme for people who want to understand
+          themselves more deeply, question their habitual ways of thinking and come home with practical tools and
+          greater personal agency.
+        </p>
+        <p>
+          It is deliberately challenging rather than indulgent: long days outdoors, simple living, thoughtful
+          conversation and guided reflection, in a small group of motivated people. It is not a spa, an escape or a
+          recovery clinic.
+        </p>
+        <p><a href="/experience">See the proposed experience</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--sand">
+    <div class="wrap">
+      <p class="eyebrow">What the programme combines</p>
+      <h2>Four strands, designed to work together.</h2>
+      <div class="grid grid-4">
+        <article class="card">
+          <span class="num">01</span>
+          <h3>Reflection and self-discovery</h3>
+          <p>Guided conversation and structured reflection to examine your habitual patterns, with space away from screens.</p>
+        </article>
+        <article class="card">
+          <span class="num">02</span>
+          <h3>Physical challenge in nature</h3>
+          <p>Trail running, surfing and camping on the Portuguese coast. Honest effort in an authentic outdoor setting.</p>
+        </article>
+        <article class="card">
+          <span class="num">03</span>
+          <h3>Practical philosophy</h3>
+          <p>Adlerian and secular Buddhist ideas, with Socratic questioning, applied to how you work and live.</p>
+        </article>
+        <article class="card">
+          <span class="num">04</span>
+          <h3>Guided psychedelic exploration</h3>
+          <p>An integral part of the proposed programme and a potential catalyst for insight, never a promise of transformation.</p>
+          <p><a href="/psychedelic-exploration">Read our candid position</a></p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap split">
+      <figure class="fig">
+        <Landscape variant="coast" />
+        <figcaption>Placeholder illustration. Photography of the Portuguese setting to follow.</figcaption>
+      </figure>
+      <div class="prose">
+        <p class="eyebrow">Who it is for</p>
+        <h2>For people who want to build, not to be repaired.</h2>
+        <p>
+          Accomplished, intellectually curious professionals, often in demanding fields such as technology, private
+          equity, law and finance, who are curious about their own psychology and want to keep growing.
+        </p>
+        <p>
+          You are probably someone who values rigour, discretion and practical outcomes, and who would enjoy the company
+          of other people who take growth seriously.
+        </p>
+        <h3>What we hope you take home</h3>
+        <ul>
+          <li>A clearer view of your own habitual reactions and assumptions.</li>
+          <li>Practical reflective tools you can keep using.</li>
+          <li>New perspectives, and a stronger sense of personal agency.</li>
+          <li>Connections with a small group of thoughtful peers.</li>
+        </ul>
+        <p class="note">These are intentions, not guarantees. Individual experiences differ.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--ink">
+    <div class="wrap split">
+      <div>
+        <p class="eyebrow">Founding cohort</p>
+        <h2>Help shape the first cohort.</h2>
+        <p>
+          We are testing interest before committing to venues, suppliers or dates. If this resonates, register your
+          interest. It is free and non-binding, and we may invite you to talk it through with us.
+        </p>
+        <dl class="facts">
+          <dt>Intended group</dt><dd>{cohort.sizeLabel}</dd>
+          <dt>Format</dt><dd>{cohort.durationLabel}, {cohort.location}</dd>
+          <dt>Price</dt><dd>{cohort.priceLabel} (indicative)</dd>
+          <dt>Status</dt><dd>{cohort.statusDetail}</dd>
+        </dl>
+        <div class="btn-row">
+          <a class="btn btn--clay" href="/founding-cohort#register">{cta.cohort}</a>
+        </div>
+      </div>
+      <div class="prose">
+        <h3>Prefer to start with reading?</h3>
+        <p>
+          We are preparing a short, evidence-based guide to psychedelics and human performance for the intellectually
+          curious. {guide.available ? 'It is free to download.' : 'It is not finished yet; register and we will tell you when it is ready.'}
+        </p>
+        <p><a href="/guide">{guide.available ? cta.guideAvailable : cta.guideForthcoming}</a></p>
+      </div>
+    </div>
+  </section>
+</Base>

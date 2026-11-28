@@ -1,0 +1,46 @@
+---
+import Base from '../layouts/Base.astro';
+import SignupForm from '../components/SignupForm.astro';
+import { guide, cta } from '../config/site';
+---
+
+<Base title="Free guide" description="A free, evidence-based guide to psychedelics and human performance for the intellectually curious.">
+  <section class="section section--sand">
+    <div class="wrap split">
+      <div class="prose">
+        <p class="eyebrow">Free guide{guide.available ? '' : ', in preparation'}</p>
+        <h1>{guide.title}</h1>
+        <p class="lede">
+          A short, evidence-based guide for accomplished professionals who want a sober understanding of what
+          psychedelics are and what research does and does not tell us.
+        </p>
+        {!guide.available && (
+          <p class="alert alert--dev">
+            <strong>The guide is not finished yet.</strong> Register and we will email you when it is ready.
+          </p>
+        )}
+
+        <h2>What it covers</h2>
+        <ul>
+          <li>What psychedelics are.</li>
+          <li>What research suggests about psychological flexibility, self-awareness and habitual thinking.</li>
+          <li>What remains uncertain about creativity, cognition and professional performance.</li>
+          <li>Why context, preparation, integration and risk matter.</li>
+          <li>Reflective questions and practical, non-drug tools.</li>
+          <li>An invitation to learn about the proposed retreat.</li>
+        </ul>
+
+        <h2>How it is written</h2>
+        <p>It will rely on credible primary research and systematic reviews, distinguish clinical studies from evidence in healthy professionals, and separate association from causation and hypothesis from established finding. It will not include dosing, sourcing or self-administration guidance, and it is not medical advice or a substitute for professional assessment.</p>
+      </div>
+      <div>
+        <SignupForm
+          type="guide"
+          heading={guide.available ? cta.guideAvailable : cta.guideForthcoming}
+          intro={guide.available ? 'Enter your email and download the guide straight away.' : 'Be first to receive it when it is ready.'}
+          submitLabel={guide.available ? cta.guideAvailable : cta.guideForthcoming}
+        />
+      </div>
+    </div>
+  </section>
+</Base>

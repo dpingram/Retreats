@@ -1,0 +1,44 @@
+# Launch blockers and unresolved decisions
+
+Internal only. Nothing here appears on the public site. Source: project brief, sections 12-15.
+
+## Hard blockers before the site goes public or any paid traffic runs
+
+| # | Item | Why it blocks | Owner |
+|---|------|---------------|-------|
+| 1 | Form endpoint and email provider chosen | Without `PUBLIC_FORM_ENDPOINT`, forms run in development mode and nothing is delivered. The site tells visitors this. Do not launch like this. | Founder |
+| 2 | Data processor named, privacy notice completed, unsubscribe mechanism live | UK GDPR / PECR. Privacy page has placeholders for processors and contact details. Every email needs an unsubscribe link. | Founder + adviser |
+| 3 | Public contact email (or decision to have none) | Not invented. FAQ and privacy pages show a holding line until `PUBLIC_CONTACT_EMAIL` is set. | Founder |
+| 4 | Name, domain and trademark clearance | "Landfall" is a provisional working name. Not checked. Footer says so. | Founder |
+| 5 | Ad platform policy review (Meta, Google, LinkedIn) | Psychedelic-related content is restricted on most platforms. Do not disguise content to avoid moderation. Treat paid channels as unproven; organic LinkedIn, newsletters and communities are the safer first test. | Founder |
+| 6 | Set `PUBLIC_INDEXABLE=true` deliberately | Site is `noindex` by default. | Founder |
+
+## Must be resolved before accepting bookings or delivering anything (not before registering interest)
+
+- Portuguese legal advice on whether a commercial retreat can lawfully supply or administer psilocybin. Decriminalisation of personal possession does not settle this.
+- Qualified facilitation, screening, informed consent, emergency arrangements, insurance and a safe delivery model.
+- Venue, dates, inclusions and final price.
+
+## Open decisions
+
+- Brand: name, logo, palette, typography. Current identity is provisional (tokens in `src/styles/global.css`, copy in `src/config/site.ts`).
+- Imagery: all visuals are placeholder illustrations. Source licensed or commissioned photography (Portuguese landscapes, trails, Atlantic coast, simple outdoor settings, reflective moments). No stock models posed as participants.
+- Hosting provider, analytics platform (Plausible wired in, off by default), CRM.
+- Programme: the five-day outline is illustrative and labelled as such. How the programme works for someone who opts out of the psychedelic element is unresolved (FAQ says so).
+- Pricing and capacity: 8-12 people and £3,500-£5,000 are test assumptions.
+- No go/no-go threshold has been agreed for the demand test.
+
+## Ebook
+
+- Not written or scientifically reviewed. Site shows a "forthcoming guide" registration. To switch to download mode: add the reviewed PDF to `public/downloads/` and set `guide.fileUrl` in `src/config/site.ts`.
+- Title is provisional. Needs verified primary sources, no dosing/sourcing/self-administration content, and a qualified reviewer.
+
+## Steve Tappin
+
+- Internal action item only. Speak with him about the concept and possible involvement. Do not assume agreement. His name, image and credentials are not on the site and must not be added without his agreement.
+
+## Demand test (after launch)
+
+- Interview 10-15 prospects (motivation, concerns, programme fit, willingness to pay the indicative price).
+- Do not treat guide sign-ups as proof of demand. Distinguish free-download leads from qualified retreat prospects.
+- Track by source/medium/campaign: visits, guide requests, cohort registrations, conversion, cost per lead, interview bookings, stated willingness to pay. The forms capture `utm_*` and referrer hostname; this goes to the form endpoint only, never to analytics.

@@ -1,0 +1,51 @@
+---
+import Base from '../layouts/Base.astro';
+import Landscape from '../components/Landscape.astro';
+import { cta } from '../config/site';
+---
+
+<Base title="Psychedelic exploration" description="A candid account of the intended role of guided psychedelic exploration in the proposed programme, what the evidence does and does not show, and what is not yet in place.">
+  <section class="page-hero">
+    <div class="hero-art" aria-hidden="true"><Landscape variant="coast" /></div>
+    <div class="wrap">
+      <p class="eyebrow">Psychedelic exploration</p>
+      <h1>An integral part of the programme, described candidly.</h1>
+      <p class="lede">What we intend, what we know, what we do not, and what must be in place before anything is offered.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap prose">
+      <h2>The intended role</h2>
+      <p>Guided psychedelic exploration is an integral part of the proposed programme and a potential catalyst for insight. It is not the sole purpose of the programme, and it is not a promise of transformation. Everything else, including the physical challenge, the reflection, the philosophy and the group, is designed to make the experience more meaningful and more useful afterwards.</p>
+
+      <h2>What the evidence does and does not show</h2>
+      <p>Research into psychedelics is active and growing. Much of it has studied clinical populations, often in small studies and in tightly controlled settings. Findings from those studies do not automatically apply to healthy, high-functioning professionals or to a retreat setting.</p>
+      <p>Interest in effects on psychological flexibility, self-awareness and habitual thinking is reasonable, and it is still a question being investigated. There is no established evidence that psychedelic use improves professional performance, and we do not claim it does. We will not claim it cures, treats or prevents any condition.</p>
+      <p>There are real risks, including difficult or distressing experiences. Some medical and psychiatric conditions and some medications make participation unsuitable. Context, preparation and integration matter a great deal.</p>
+      <p>Our free guide, once finished, will go into this in more depth with references. <a href="/guide">Find out about the guide</a>.</p>
+
+      <h2>How we intend to approach it</h2>
+      <ul>
+        <li>Participation is informed and voluntary, in any session, at any point.</li>
+        <li>Suitability and safety screening are essential, and not everyone who applies will be suitable.</li>
+        <li>Preparation beforehand and integration afterwards are part of the design.</li>
+        <li>Qualified facilitation, emergency arrangements and insurance are required before the programme runs.</li>
+        <li>Guided sessions are kept separate from strenuous activity, surfing, driving and other hazardous activities.</li>
+      </ul>
+
+      <h2>What is not yet in place</h2>
+      <p>The delivery model is being developed. Portugal has decriminalised personal possession of some drugs, but that does not establish that a commercial retreat can lawfully supply or administer psilocybin. We will obtain Portuguese legal advice and put qualified facilitation, screening, consent, emergency arrangements and insurance in place before accepting any booking or delivering the programme.</p>
+      <p>Until then, this website describes a proposed concept. It is not an offer, and nothing can be booked or paid for. We will not ask for sensitive health information at this stage.</p>
+
+      <h2>What we will not do</h2>
+      <ul>
+        <li>Promise breakthroughs, enlightenment or better professional performance.</li>
+        <li>Give dosing, sourcing or self-administration guidance.</li>
+        <li>Present this as medical advice or treatment.</li>
+      </ul>
+
+      <div class="btn-row"><a class="btn btn--clay" href="/founding-cohort#register">{cta.cohort}</a></div>
+    </div>
+  </section>
+</Base>
