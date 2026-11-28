@@ -1,0 +1,36 @@
+---
+import Base from '../layouts/Base.astro';
+import SignupForm from '../components/SignupForm.astro';
+import { ebook, cta } from '../config/site';
+---
+
+<Base title="Free ebook" description={`${ebook.title}: a free ebook on what psychedelics are, what the research shows and where the hype runs ahead of the science.`}>
+  <section class="section section--sand">
+    <div class="wrap split">
+      <div class="prose">
+        <p class="eyebrow">Free ebook{ebook.available ? '' : ` · ${ebook.publishedLabel}`}</p>
+        <h1>{ebook.title}</h1>
+        <p class="lede">{ebook.subtitle}. What psychedelics are, what the research actually says, and where the hype runs ahead of the science. Written for people who read the paper, not the headline.</p>
+
+        <h2>Inside</h2>
+        <ul>
+          <li>What psychedelics are, in plain English.</li>
+          <li>What the research says about how they affect thinking, perspective and habit.</li>
+          <li>Creativity, cognition and performance: what’s real and what’s wishful.</li>
+          <li>Why setting, preparation and integration matter as much as the substance.</li>
+          <li>The risks, honestly, and who shouldn’t go near them.</li>
+          <li>Practical tools for thinking differently, with or without psychedelics.</li>
+        </ul>
+        <p class="note">No dosing or sourcing advice. Not medical advice.</p>
+      </div>
+      <div>
+        <SignupForm
+          type="ebook"
+          heading={ebook.available ? cta.ebook : 'Get it first'}
+          intro={ebook.available ? 'Enter your email and download it now.' : `${ebook.publishedLabel}. Sign up and it lands in your inbox the day it’s published.`}
+          submitLabel={ebook.available ? cta.ebook : 'Send me the ebook'}
+        />
+      </div>
+    </div>
+  </section>
+</Base>

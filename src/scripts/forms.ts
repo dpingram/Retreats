@@ -105,6 +105,7 @@ async function onSubmit(event: SubmitEvent) {
     role_sector: String(data.get('role_sector') || '').trim(),
     motivation: String(data.get('motivation') || '').trim(),
     price_comfort: String(data.get('price_comfort') || ''),
+    departure: String(data.get('departure') || ''),
     marketing_consent: true,
     consent_text: form.dataset.consentText || '',
     attribution: captureAttribution(),

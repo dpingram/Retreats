@@ -1,5 +1,5 @@
 ---
-import { site, cohort, nav } from '../config/site';
+import { site, nav, departures, cta } from '../config/site';
 const year = new Date().getFullYear();
 ---
 
@@ -8,10 +8,7 @@ const year = new Date().getFullYear();
     <div class="cols">
       <div>
         <h2>{site.name}</h2>
-        <p>
-          A proposed five-day personal development retreat in Portugal. Currently testing interest in a founding
-          cohort.
-        </p>
+        <p>Five-day expeditions on Portugal’s Atlantic coast. Trail, ocean, psilocybin and the hard questions, in groups of twelve.</p>
         {site.contactEmail && <p><a href={`mailto:${site.contactEmail}`}>{site.contactEmail}</a></p>}
       </div>
       <div>
@@ -22,17 +19,15 @@ const year = new Date().getFullYear();
         </ul>
       </div>
       <div>
-        <h2>Status</h2>
-        <p>
-          <strong>{cohort.statusLabel}.</strong>{' '}
-          {cohort.statusDetail} Nothing on this site is an offer of sale or a confirmed service.
-        </p>
+        <h2>2027 expeditions</h2>
+        <ul>
+          {departures.map((d) => <li><strong>{d.season}</strong>: {d.dates}</li>)}
+        </ul>
+        <p><a href="/dates#apply">{cta.apply}</a></p>
       </div>
     </div>
     <p class="fine">
-      &copy; {year} {site.name}.
-      {site.nameIsProvisional && ' Working name and identity are provisional.'}{' '}
-      This programme is not medical, psychological or therapeutic treatment, and nothing here is medical advice.
+      &copy; {year} {site.name}. Personal development, not medical or psychological treatment. Nothing on this site is medical advice.
     </p>
   </div>
 </footer>

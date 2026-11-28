@@ -1,17 +1,17 @@
 ---
-import { site, cta, consent, guide, integrations } from '../config/site';
+import { site, cta, consent, ebook, integrations, departures } from '../config/site';
 
 interface Props {
-  type: 'guide' | 'cohort';
+  type: 'ebook' | 'apply';
   heading: string;
   intro?: string;
   submitLabel: string;
 }
 const { type, heading, intro, submitLabel } = Astro.props;
 const id = `form-${type}`;
-const consentText = type === 'guide' ? consent.guide(site.name) : consent.cohort(site.name);
-const devMode = integrations.formEndpoint === '';
-const successHeading = type === 'guide' ? (guide.available ? 'Thank you. Your guide is ready.' : 'You are on the list.') : 'Thank you. Your interest is registered.';
+const consentText = type === 'ebook' ? consent.ebook(site.name) : consent.apply(site.name);
+const successHeading =
+  type === 'ebook' ? (ebook.available ? 'Your ebook is ready.' : 'You’re on the list.') : 'Application received.';
 ---
 
 <div class="form-card" data-lead-wrap>
@@ -22,7 +22,6 @@ const successHeading = type === 'guide' ? (guide.available ? 'Thank you. Your gu
     data-lead-form={type}
     data-endpoint={integrations.formEndpoint}
     data-consent-text={consentText}
-    data-guide-url={guide.available ? guide.fileUrl : ''}
     aria-labelledby={`${id}-heading`}
   >
     <h2 id={`${id}-heading`}>{heading}</h2>
@@ -41,27 +40,33 @@ const successHeading = type === 'guide' ? (guide.available ? 'Thank you. Your gu
       <input id={`${id}-name`} name="name" type="text" autocomplete="name" />
     </div>
 
-    {type === 'cohort' && (
+    {type === 'apply' && (
       <>
         <div class="field">
-          <label for={`${id}-role`}>Role or sector <span class="hint">(optional)</span></label>
-          <input id={`${id}-role`} name="role_sector" type="text" autocomplete="organization-title" placeholder="For example: partner, law" />
+          <label for={`${id}-departure`}>Which expedition? <span class="hint">(optional)</span></label>
+          <select id={`${id}-departure`} name="departure">
+            <option value="">I’m flexible</option>
+            {departures.map((d) => <option value={d.id}>{d.season}: {d.dates}</option>)}
+          </select>
         </div>
         <div class="field">
-          <label for={`${id}-motivation`}>What draws you to this? <span class="hint">(optional, a sentence or two)</span></label>
+          <label for={`${id}-role`}>What do you do? <span class="hint">(optional)</span></label>
+          <input id={`${id}-role`} name="role_sector" type="text" autocomplete="organization-title" placeholder="For example: founder, fintech" />
+        </div>
+        <div class="field">
+          <label for={`${id}-motivation`}>Why now? <span class="hint">(optional, a sentence or two)</span></label>
           <textarea id={`${id}-motivation`} name="motivation" maxlength="1000"></textarea>
         </div>
         <div class="field">
-          <label for={`${id}-price`}>How does the indicative price feel to you? <span class="hint">(optional)</span></label>
+          <label for={`${id}-price`}>Does the price work for you? <span class="hint">(optional)</span></label>
           <select id={`${id}-price`} name="price_comfort">
             <option value="">Prefer not to say</option>
-            <option value="comfortable">Comfortable</option>
-            <option value="stretch">A stretch, but I would consider it</option>
-            <option value="too_high">Too high</option>
-            <option value="depends">Depends on what is included</option>
+            <option value="comfortable">Yes</option>
+            <option value="stretch">It’s a stretch, but yes</option>
+            <option value="too_high">Not at the moment</option>
           </select>
         </div>
-        <p class="form-note">Please do not include medical or health information. We are not collecting any at this stage.</p>
+        <p class="form-note">Please don’t include medical details here. Screening comes later, privately.</p>
       </>
     )}
 
@@ -73,15 +78,13 @@ const successHeading = type === 'guide' ? (guide.available ? 'Thank you. Your gu
     <div class="field">
       <div class="check">
         <input id={`${id}-consent`} name="consent" type="checkbox" required aria-describedby={`${id}-consent-error`} />
-        <label for={`${id}-consent`}>
-          {consentText} See the <a href="/privacy">privacy notice</a>.
-        </label>
+        <label for={`${id}-consent`}>{consentText} See our <a href="/privacy">privacy notice</a>.</label>
       </div>
       <div class="error" id={`${id}-consent-error`} data-error-for="consent"></div>
     </div>
 
     <button class="btn btn--clay" type="submit" data-submit>{submitLabel}</button>
-    <p class="form-note" data-note>{cta.nonBinding}</p>
+    {type === 'apply' && <p class="form-note">{cta.applyTerms}</p>}
   </form>
 
   <div class="success" data-success hidden>
@@ -90,14 +93,14 @@ const successHeading = type === 'guide' ? (guide.available ? 'Thank you. Your gu
       Development mode: this submission was validated but <strong>not delivered or stored anywhere</strong>. Set
       PUBLIC_FORM_ENDPOINT to enable delivery.
     </div>
-    <p data-success-body>
-      {type === 'guide'
-        ? guide.available
-          ? 'Use the link below to download the guide.'
-          : 'The guide has not been finished yet. We will email you when it is ready. You can unsubscribe at any time.'
-        : 'This is non-binding. We will be in touch as the programme develops, and may ask if you would be willing to talk through your interest in more detail.'}
+    <p>
+      {type === 'ebook'
+        ? ebook.available
+          ? 'Download it below. We’ll also send a copy to your inbox.'
+          : `It lands in your inbox the day it’s published (${ebook.publishedLabel.toLowerCase()}).`
+        : 'We’ll be in touch to set up a short conversation: who you are, what you’re after, and whether this is the right fit.'}
     </p>
-    {type === 'guide' && guide.available && <p><a class="btn" href={guide.fileUrl} download>Download the guide (PDF)</a></p>}
+    {type === 'ebook' && ebook.available && <p><a class="btn" href={ebook.fileUrl} download>Download the ebook (PDF)</a></p>}
   </div>
 </div>
 

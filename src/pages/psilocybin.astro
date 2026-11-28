@@ -1,0 +1,92 @@
+---
+import Base from '../layouts/Base.astro';
+import Landscape from '../components/Landscape.astro';
+import { cta } from '../config/site';
+---
+
+<Base title="Psilocybin" description="Why a guided psilocybin session sits at the centre of the programme, how it works, who it isn’t for, and how we keep it safe.">
+  <section class="page-hero">
+    <div class="hero-art" aria-hidden="true"><Landscape variant="coast" /></div>
+    <div class="wrap">
+      <p class="eyebrow">Psilocybin</p>
+      <h1>A door, not the destination.</h1>
+      <p class="lede">The guided psilocybin session is the centre of the programme. Here’s why it’s there, how it works, and how we keep it safe.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap split">
+      <div class="prose">
+        <h2>Why it’s here</h2>
+        <p>Psilocybin, the active compound in so-called magic mushrooms, can temporarily loosen the grip of habitual thinking. People describe seeing their lives, relationships and choices from a completely different vantage point. Some call it one of the most meaningful experiences of their lives.</p>
+        <p>It has been studied in clinical trials at institutions including Johns Hopkins and Imperial College London, and research into what it does to the mind is moving fast.</p>
+        <p>We don’t think it’s magic, and we don’t think it does the work for you. What it can do is open a door. Everything else in the programme is designed so that you walk through it, and keep walking when you get home.</p>
+      </div>
+      <div class="prose">
+        <h2>What we don’t do</h2>
+        <ul>
+          <li>Promise breakthroughs, enlightenment or a new you.</li>
+          <li>Treat it as a party or a performance hack.</li>
+          <li>Wrap it in mysticism, ceremony or guru talk.</li>
+          <li>Give anyone psilocybin without screening and preparation.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--sand">
+    <div class="wrap">
+      <h2>How it works</h2>
+      <div class="grid grid-4">
+        <article class="card">
+          <span class="num">Before</span>
+          <h3>Screening and preparation</h3>
+          <p>Private medical and psychological screening, and two preparation calls. You’ll know what to expect, how to set an intention, and how to meet whatever comes up.</p>
+        </article>
+        <article class="card">
+          <span class="num">Day 3</span>
+          <h3>Getting ready</h3>
+          <p>A day of preparation on site: one-to-ones with your facilitator, a final check-in, a light dinner and an early night.</p>
+        </article>
+        <article class="card">
+          <span class="num">Day 4</span>
+          <h3>The session</h3>
+          <p>A sheltered, quiet spot near the ocean. Trained facilitators with you from start to finish. Nothing else scheduled: no exertion, no water, no driving.</p>
+        </article>
+        <article class="card">
+          <span class="num">After</span>
+          <h3>Integration</h3>
+          <p>A full integration day on site, then six weeks of group and one-to-one sessions to turn what you saw into what you do.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap split">
+      <div class="prose">
+        <h2>Safety, without the small print</h2>
+        <p>Psilocybin isn’t risk-free. Sessions can be hard as well as profound, and for some people it isn’t appropriate at all. That’s why we screen everyone, keep groups small, and keep facilitators with you throughout.</p>
+        <p>Some medical and psychiatric conditions and some medications rule people out, including a personal or close family history of psychosis or bipolar disorder. If that’s you, we’ll tell you honestly, and we’d rather lose a booking than take a risk with you.</p>
+        <p>Taking part is always your choice. Nobody is ever pressured into it.</p>
+      </div>
+      <div class="prose">
+        <h2>The law</h2>
+        <p>Psilocybin is a controlled substance in Portugal, as it is in the UK. Portugal decriminalised personal possession in 2001, which is not the same thing as a licence, and we don’t pretend otherwise.</p>
+        <p>The session only runs in a form that Portuguese legal advice confirms is lawful. If that ever changes how it’s delivered, you’ll hear it from us before you commit to anything.</p>
+        <p class="note">Personal development, not medical treatment. Nothing here is medical advice.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--ink">
+    <div class="wrap measure">
+      <h2>Want the full picture first?</h2>
+      <p>Our free ebook goes deeper into what psychedelics are and what the research does and doesn’t show.</p>
+      <div class="btn-row">
+        <a class="btn btn--clay" href="/dates#apply">{cta.apply}</a>
+        <a class="btn btn--ghost-light" href="/ebook">{cta.ebook}</a>
+      </div>
+    </div>
+  </section>
+</Base>

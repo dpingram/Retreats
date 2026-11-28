@@ -1,0 +1,69 @@
+---
+import Base from '../layouts/Base.astro';
+import Landscape from '../components/Landscape.astro';
+import { expedition, cta } from '../config/site';
+import { before, days, after } from '../config/programme';
+---
+
+<Base title="The programme" description="Five days on Portugal’s Atlantic coast: trail running, surfing, wild camping, practical philosophy and a guided psilocybin session, with preparation before and six weeks of integration after.">
+  <section class="page-hero">
+    <div class="hero-art" aria-hidden="true"><Landscape variant="trail" /></div>
+    <div class="wrap">
+      <p class="eyebrow">The programme</p>
+      <h1>Five days. No luxury. No screens. No hiding.</h1>
+      <p class="lede">Every day is built for one thing: getting you far enough out of your normal life to see it clearly.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="phase card">
+        <p class="eyebrow">Weeks before</p>
+        <h2>{before.title}</h2>
+        <p>{before.body}</p>
+      </div>
+
+      <ol class="programme">
+        {days.map((d) => (
+          <li class="programme-day">
+            <div class="programme-head">
+              <span class="num">{d.day}</span>
+              <h2>{d.name}</h2>
+              <p class="theme">{d.theme}</p>
+            </div>
+            <ul>{d.items.map((i) => <li>{i}</li>)}</ul>
+          </li>
+        ))}
+      </ol>
+
+      <div class="phase card">
+        <p class="eyebrow">Six weeks after</p>
+        <h2>{after.title}</h2>
+        <p>{after.body}</p>
+      </div>
+      <p class="note">Running order flexes with the swell and the weather. The psilocybin day never shares a day with surfing, running or driving.</p>
+    </div>
+  </section>
+
+  <section class="section section--sand">
+    <div class="wrap grid grid-2">
+      <div class="prose">
+        <h2>Where</h2>
+        <p>A coastal basecamp on Portugal’s Atlantic edge, a couple of hours from Lisbon. Cliffs, empty beaches, pine and scrub, and an ocean that does what it likes. You sleep under canvas, eat outdoors and wash in outdoor showers. Comfortable enough to sleep well. Simple enough to notice everything.</p>
+      </div>
+      <div class="prose">
+        <h2>How fit do I need to be?</h2>
+        <p>Fit enough to run or fast-walk 10 km on trails and happy getting into cold water. You don’t need to have surfed before. We group runs by pace, and the point is effort, not speed.</p>
+        <p>{expedition.groupLabel}. {expedition.durationLabel}. Pick-up and drop-off in {expedition.meetingPoint}.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--ink">
+    <div class="wrap measure">
+      <h2>Sound like you?</h2>
+      <p>2027 dates are open. Twelve places on each expedition.</p>
+      <div class="btn-row"><a class="btn btn--clay" href="/dates#apply">{cta.apply}</a></div>
+    </div>
+  </section>
+</Base>

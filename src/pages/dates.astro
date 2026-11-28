@@ -1,0 +1,55 @@
+---
+import Base from '../layouts/Base.astro';
+import SignupForm from '../components/SignupForm.astro';
+import Landscape from '../components/Landscape.astro';
+import { expedition, departures, cta } from '../config/site';
+---
+
+<Base title="Dates and price" description="2027 expedition dates, price and what’s included. Apply for a place on a five-day expedition on Portugal’s Atlantic coast.">
+  <section class="page-hero">
+    <div class="hero-art" aria-hidden="true"><Landscape variant="ridge" /></div>
+    <div class="wrap">
+      <p class="eyebrow">Dates and price</p>
+      <h1>2027 expeditions.</h1>
+      <p class="lede">Four expeditions a year, one each season. Twelve places on each. {expedition.price} {expedition.priceNote}, everything included from Lisbon.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="departures">
+        {departures.map((d) => (
+          <article class="card departure">
+            <p class="eyebrow">{d.season}</p>
+            <h3>{d.dates}</h3>
+            <p>{d.note}</p>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--sand">
+    <div class="wrap split">
+      <div class="prose">
+        <h2>{expedition.price} <span class="price-note">{expedition.priceNote}</span></h2>
+        <h3>Included</h3>
+        <ul>{expedition.included.map((i) => <li>{i}</li>)}</ul>
+        <h3>Not included</h3>
+        <ul>{expedition.excluded.map((i) => <li>{i}</li>)}</ul>
+
+        <h2>How applying works</h2>
+        <ol>
+          <li>Send your application. It takes two minutes.</li>
+          <li>We set up a short call to get to know you and answer your questions.</li>
+          <li>Private medical and psychological screening.</li>
+          <li>We confirm your place.</li>
+        </ol>
+        <p class="note">{cta.applyTerms}</p>
+      </div>
+      <div id="apply">
+        <SignupForm type="apply" heading={cta.apply} intro="Only your email is required. The rest helps us get the conversation going." submitLabel="Send application" />
+      </div>
+    </div>
+  </section>
+</Base>

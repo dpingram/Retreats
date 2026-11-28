@@ -1,63 +1,67 @@
 ---
 import Base from '../layouts/Base.astro';
-import { site, cohort, cta } from '../config/site';
+import { site, expedition, cta } from '../config/site';
 ---
 
-<Base title="FAQ and contact" description="Answers about suitability, logistics, price status, safety and what is and is not confirmed for the proposed retreat.">
+<Base title="FAQ" description="Fitness, psilocybin, safety, the law, price, dates and how applying works.">
   <section class="section">
     <div class="wrap">
-      <p class="eyebrow">FAQ and contact</p>
-      <h1>Straight answers, including what we do not know yet.</h1>
+      <p class="eyebrow">FAQ</p>
+      <h1>The questions people actually ask.</h1>
 
       <div class="faq" style="margin-top:2rem">
         <details>
-          <summary>Can I book a place?</summary>
-          <p>Not yet. We are testing interest in a proposed founding cohort. You can register interest, which is free and non-binding. No deposits or payments are being taken.</p>
+          <summary>Who comes on these expeditions?</summary>
+          <p>Successful, curious people who want to understand themselves better: founders, partners, operators and leaders, often in tech, finance, law and private equity. What they share isn’t a job title. It’s wanting to grow.</p>
         </details>
         <details>
-          <summary>When and where will it run?</summary>
-          <p>Portugal is the intended location and the programme is approximately five days. No dates, venue or region have been confirmed.</p>
+          <summary>Is this a luxury retreat?</summary>
+          <p>No. You sleep under canvas, eat outdoors, run trails and surf cold water. It’s comfortable enough to sleep well and simple enough to notice everything. If you want a spa, there are plenty.</p>
         </details>
         <details>
-          <summary>How much will it cost?</summary>
-          <p>The indicative range we are testing is {cohort.priceLabel}. It is not a final price. What is included has not been defined.</p>
+          <summary>How fit do I need to be?</summary>
+          <p>Fit enough to run or fast-walk 10 km on trails and happy in cold water. No surfing experience needed. Runs are grouped by pace.</p>
         </details>
         <details>
-          <summary>Who is it for?</summary>
-          <p>Accomplished, intellectually curious professionals who want to build on their success through reflection and self-understanding, and who are comfortable with a physically challenging, outdoor programme.</p>
-        </details>
-        <details>
-          <summary>Do I have to take part in the psychedelic element?</summary>
-          <p>Participation in any guided session is informed and voluntary. Guided psychedelic exploration is intended to be an integral part of the programme, and how it works for someone who decides not to take part is still being worked out.</p>
+          <summary>Do I have to take psilocybin?</summary>
+          <p>No. It’s always your choice. Most people come for it, but if you decide not to, you’ll spend that day in quiet reflection with the team and take full part in integration.</p>
         </details>
         <details>
           <summary>Is it safe?</summary>
-          <p>There are real risks, and we are not making safety claims for something that does not yet exist. Suitability and safety screening, preparation, qualified facilitation, emergency arrangements and insurance are required before the programme runs. Read more on the <a href="/psychedelic-exploration">psychedelic exploration</a> page.</p>
+          <p>Psilocybin isn’t risk-free, and anyone who says otherwise is selling something. We screen everyone medically and psychologically, prepare you properly, keep trained facilitators with you throughout and keep the session apart from any physical activity. Some conditions and medications rule people out. <a href="/psilocybin">More on safety</a>.</p>
         </details>
         <details>
           <summary>Is it legal?</summary>
-          <p>The commercial delivery model has not been legally verified. Decriminalisation of personal possession in Portugal does not establish that a commercial retreat can lawfully supply or administer psilocybin. We will take Portuguese legal advice before accepting any booking or delivering the programme.</p>
+          <p>Psilocybin is controlled in Portugal, as in the UK. Portugal decriminalised personal possession in 2001, but that isn’t a licence. The session only runs in a form Portuguese legal advice confirms is lawful, and if that ever changes how it’s delivered, we’ll tell you before you commit to anything.</p>
         </details>
         <details>
-          <summary>Is this therapy or medical treatment?</summary>
-          <p>No. It is a personal development programme. It is not medical, psychological or therapeutic treatment, and nothing on this site is medical advice. If you have health concerns, speak to a qualified professional.</p>
+          <summary>Is this therapy?</summary>
+          <p>No. It’s personal development and mental wellbeing, not medical or psychological treatment. If you’re in crisis or need clinical care, this isn’t the right place, and we’ll tell you so.</p>
         </details>
         <details>
-          <summary>Who will facilitate it?</summary>
-          <p>Facilitators have not been confirmed, and we will not name anyone until they have agreed to be named.</p>
+          <summary>What does it cost and what’s included?</summary>
+          <p>{expedition.price} {expedition.priceNote}. That covers preparation, screening, transfers from Lisbon, four nights at basecamp, all food, all activities and kit, coaching, the psilocybin session and six weeks of integration. Flights and travel insurance are extra. <a href="/dates">Full details</a>.</p>
+        </details>
+        <details>
+          <summary>How does applying work?</summary>
+          <p>Send an application, then we’ll set up a short call, then screening, then we confirm your place. Applying is free and commits you to nothing.</p>
+        </details>
+        <details>
+          <summary>Can I keep my phone?</summary>
+          <p>No. Phones go in the box on day one and come back on day five. We keep an emergency contact line for your family.</p>
         </details>
         <details>
           <summary>What happens to my details?</summary>
-          <p>We use them to send what you asked for and to contact you about the founding cohort. We do not collect medical information at this stage. See the <a href="/privacy">privacy notice</a>.</p>
+          <p>We use them to handle your application or send what you asked for. We never ask for medical information on this site. See the <a href="/privacy">privacy notice</a>.</p>
         </details>
       </div>
 
       <div class="prose" style="margin-top:3rem">
-        <h2>Contact</h2>
+        <h2>Still have a question?</h2>
         {site.contactEmail
           ? <p>Email <a href={`mailto:${site.contactEmail}`}>{site.contactEmail}</a>.</p>
-          : <p>Direct contact details will be published here once available. In the meantime, register interest and we will be in touch.</p>}
-        <div class="btn-row"><a class="btn btn--clay" href="/founding-cohort#register">{cta.cohort}</a></div>
+          : <p>Apply and ask us on the call. Applying commits you to nothing.</p>}
+        <div class="btn-row"><a class="btn btn--clay" href="/dates#apply">{cta.apply}</a></div>
       </div>
     </div>
   </section>

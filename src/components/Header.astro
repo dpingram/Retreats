@@ -7,14 +7,14 @@ const path = Astro.url.pathname.replace(/\/$/, '') || '/';
   <div class="wrap">
     <a class="brand" href="/" aria-label={`${site.name} home`}>
       {site.name}
-      <small>Retreat, Portugal</small>
+      <small>Atlantic Portugal</small>
     </a>
     <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
     <nav class="nav" id="site-nav" aria-label="Main">
       {nav.map((item) => (
         <a href={item.href} aria-current={path === item.href ? 'page' : undefined}>{item.label}</a>
       ))}
-      <a class="btn btn--clay" href="/founding-cohort#register">{cta.cohortShort}</a>
+      <a class="btn btn--clay" href="/dates#apply">{cta.applyShort}</a>
     </nav>
   </div>
 </header>
