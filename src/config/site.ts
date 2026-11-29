@@ -38,6 +38,7 @@ export const expedition = {
     'Four nights at our coastal basecamp, under canvas',
     'All meals, cooked over fire and from local producers',
     'Trail running, surfing and all kit and instruction',
+    'Wood-fired sauna and ice bath, every day but one',
     'Coaching, facilitation and the guided psilocybin session',
     'Integration sessions for six weeks after you leave',
   ],
